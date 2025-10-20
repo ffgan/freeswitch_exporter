@@ -36,7 +36,7 @@ jobs:
           - goos: openbsd
             goarch: arm64
           - goos: solaris
-            goarch: arm64
+            goarch: amd64
           - goos: windows
             goarch: amd64
           - goos: windows
