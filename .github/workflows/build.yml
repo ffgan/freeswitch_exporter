@@ -64,7 +64,7 @@ jobs:
       - name: Upload files to Artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: freeswitch_exporter-${{ matrix.goos }}-${{ matrix.goarch }}.zip
+          name: freeswitch_exporter-${{ matrix.goos }}-${{ matrix.goarch }}
           path: |
             ./freeswitch_exporter
 
